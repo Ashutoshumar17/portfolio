@@ -141,16 +141,24 @@ const CONFIG = {
       ],
     },
     {
-      title: "RAG Question Answering System",
+      title: "Secure PDF RAG Q&A System (Hybrid RAG + Guardrails)",
       category: "software-ai",
       description:
-        "Retrieval-Augmented Generation pipeline embedding a knowledge base using all-MiniLM-L6-v2 / Qdrant vector search. Ranks documents by cosine similarity and provides contextual grounding to Groq's GPT-OSS-120B.",
-      technologies: ["Python", "Sentence Transformers", "Qdrant", "Groq API", "RAG"],
-      repoUrl: "https://github.com/Ashutoshumar17/RAG_QnA",
+        "Retrieval-Augmented Generation system for querying multi-page PDFs with Hybrid Search (Dense + BM25 via RRF), Cross-Encoder Reranking, AI Security Guardrails, and an automated evaluation suite.",
+      technologies: [
+        "Python",
+        "Sentence Transformers",
+        "BM25",
+        "Cross-Encoder",
+        "PyMuPDF",
+        "Groq API",
+        "NumPy",
+      ],
+      repoUrl: "https://github.com/Ashutoshumar17/hybrid-rag-guardrails-",
       demoUrl: "",
       bullets: [
-        "Vector search semantic retrieval ranking documents for context grounding",
-        "In-memory embedding management and low-latency answer generation",
+        "Hybrid retrieval (all-MiniLM-L6-v2 + BM25Okapi via RRF) with ms-marco-MiniLM-L-6-v2 reranking",
+        "AI security guardrails for prompt injection defense, PII/secret redaction, and grounded citations",
       ],
     },
     {
