@@ -167,6 +167,27 @@ const CONFIG = {
       ],
     },
     {
+      title: "JARVIS Cyberdeck — AI Assistant & PC Remote Control",
+      category: "software-ai",
+      description:
+        "HTTPS-enabled personal AI assistant and Windows PC remote-control web app built with FastAPI, Groq, and OpenCV. Combines a tool-calling agent with live system monitoring, webcam streaming, clipboard sync, and OS-level controls.",
+      technologies: [
+        "FastAPI",
+        "Python",
+        "Groq API",
+        "OpenCV",
+        "Pydantic",
+        "Uvicorn",
+        "Tavily API",
+      ],
+      repoUrl: "https://github.com/Ashutoshumar17/JARVIS-Cyberdeck",
+      demoUrl: "",
+      bullets: [
+        "Groq tool-calling agent with Tavily web search, OpenWeatherMap, and AST-based safe calculator",
+        "Live OpenCV webcam streaming, psutil CPU/battery telemetry, clipboard sync, and Windows OS control over HTTPS",
+      ],
+    },
+    {
       title: "AI Agent with Tool Calling",
       category: "software-ai",
       description:
@@ -255,19 +276,6 @@ const CONFIG = {
       bullets: [
         "Five-stage inverter loop design analyzing propagation delay and frequency",
         "Full DRC/LVS layout verification and transient simulation",
-      ],
-    },
-    {
-      title: "FIFO Inventory Management System",
-      category: "software-ai",
-      description:
-        "Object-oriented Python inventory management system implementing the First-In First-Out (FIFO) algorithm with CSV-based persistent storage, automated stock tracking, and profit valuation.",
-      technologies: ["Python", "OOP", "CSV Persistence", "Algorithms"],
-      repoUrl: "https://github.com/Ashutoshumar17/FIFO-Inventory-Management-System",
-      demoUrl: "",
-      bullets: [
-        "Clean object-oriented architecture for inventory ops and sales processing",
-        "Automated inventory valuation and transaction history logging",
       ],
     },
     {
